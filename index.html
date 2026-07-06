@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>thaana keyboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      @font-face {
+        font-family: "AK_Rasmee";
+        src: url("fonts/AK_Rasmee.ttf") format("truetype");
+      }
+
+      html,
+      body {
+        height: 100%;
+        direction: rtl;
+        font-family: "AK_Rasmee", sans-serif;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+      }
+
+      main {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      input.thaana {
+        font-size: 1.25rem;
+        max-width: 300px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="px-3">
+      <input class="thaana form-control form-control-lg" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off">
+    </main>
+    <footer class="text-center text-muted small py-3">
+      ފޮންޓް: <a href="https://www.akurutype.com/fonts/rasmee" target="_blank" rel="noopener">ރަސްމީ</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
